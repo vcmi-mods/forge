@@ -1,1 +1,9 @@
-{"core:timed": {"patches": {"appendItems": ["spells/seldonDuration"]}}}
+{
+	"core:timed" : {
+		"patches" : {
+			"appendItems" : [
+				"spells/seldonDuration"
+			]
+		}
+	}
+}

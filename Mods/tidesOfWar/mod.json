@@ -1,13 +1,13 @@
 {
-  "name": "Replicator compatibility — tidesOfWar",
-  "description": "Adds only Treasure, Minor and Major artifact replication recipes; excludes Relic and Special artifacts.",
-  "version": "1.0.0",
-  "author": "Forge QA compatibility patch",
-  "modType": "Compatibility",
-  "depends": [
-    "tides-of-war.artifacts"
-  ],
-  "factions": [
-    "config/forge/replicatorCompat"
-  ]
+	"name" : "Replicator compatibility — tidesOfWar",
+	"description" : "Adds only Treasure, Minor and Major artifact replication recipes; excludes Relic and Special artifacts.",
+	"version" : "1.0.0",
+	"author" : "Forge QA compatibility patch",
+	"modType" : "Compatibility",
+	"depends" : [
+		"tides-of-war.artifacts"
+	],
+	"factions" : [
+		"config/forge/replicatorCompat"
+	]
 }

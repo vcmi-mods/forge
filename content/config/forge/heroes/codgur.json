@@ -1,49 +1,49 @@
 {
-	"04codgur": {
-		"army": [
+	"04codgur" : {
+		"army" : [
 			{
-				"creature": "recruit",
-				"max": 20,
-				"min": 10
+				"creature" : "recruit",
+				"max" : 20,
+				"min" : 10
 			},
 			{
-				"creature": "pyro",
-				"max": 5,
-				"min": 3
+				"creature" : "pyro",
+				"max" : 5,
+				"min" : 3
 			},
 			{
-				"creature": "pyro",
-				"max": 5,
-				"min": 3
+				"creature" : "pyro",
+				"max" : 5,
+				"min" : 3
 			}
 		],
-		"class": "cyborg",
-		"images": {
-			"large": "forge/heroes/codgur/portraitlarge.png",
-			"small": "forge/heroes/codgur/portraitsmall.png",
-			"specialtyLarge": "forge/heroes/codgur/speclarge.png",
-			"specialtySmall": "forge/heroes/codgur/specsmall.png"
+		"class" : "cyborg",
+		"images" : {
+			"large" : "forge/heroes/codgur/portraitlarge.png",
+			"small" : "forge/heroes/codgur/portraitsmall.png",
+			"specialtyLarge" : "forge/heroes/codgur/speclarge.png",
+			"specialtySmall" : "forge/heroes/codgur/specsmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "resistance"
+				"level" : "basic",
+				"skill" : "resistance"
 			},
 			{
-				"level": "basic",
-				"skill": "tactics"
+				"level" : "basic",
+				"skill" : "tactics"
 			}
 		],
-		"specialty": {
-			"creature": "jumpSoldier"
+		"specialty" : {
+			"creature" : "jumpSoldier"
 		},
-		"texts": {
-			"biography": "As a trusted servant of Agar, Codgur joined the army of Deyja with his master to create a new world. Great understanding of his kind was a main asset of this cold-blooded Minotaur.",
-			"name": "Codgur",
-			"specialty": {
-				"description": "Sky Brawlers and their upgrades gain +1 Speed and +5% base Attack and Defense for each complete group of 6 hero level(s).",
-				"name": "Sky Brawlers",
-				"tooltip": "Creature Bonus: Sky Brawlers"
+		"texts" : {
+			"biography" : "As a trusted servant of Agar, Codgur joined the army of Deyja with his master to create a new world. Great understanding of his kind was a main asset of this cold-blooded Minotaur.",
+			"name" : "Codgur",
+			"specialty" : {
+				"description" : "Sky Brawlers and their upgrades gain +1 Speed and +5% base Attack and Defense for each complete group of 6 hero level(s).",
+				"name" : "Sky Brawlers",
+				"tooltip" : "Creature Bonus: Sky Brawlers"
 			}
 		}
 	}

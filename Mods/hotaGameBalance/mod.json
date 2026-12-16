@@ -1,53 +1,53 @@
 {
-  "name": "HotA hero balance compatibility",
-  "description": "Adjusts Forge hero specialties and their descriptions to HotA Game Balance: Heroes. No changes to starting armies, economy or skills.",
-  "modType": "Compatibility",
-  "version": "1.0",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "depends": [
-    "hota.gameBalance.heroes"
-  ],
-  "heroes": [
-    "config/forge/heroes.json"
-  ],
-  "english": {
-    "translations": [
-      "translation/english.json"
-    ]
-  },
-  "polish": {
-    "translations": [
-      "translation/polish.json"
-    ],
-    "name": "Kompatybilność balansu bohaterów HotA",
-    "description": "Dostosowuje specjalizacje bohaterów Kuźni do HotA Game Balance: Heroes."
-  },
-  "russian": {
-    "translations": [
-      "translation/russian.json"
-    ]
-  },
-  "czech": {
-    "translations": [
-      "translation/czech.json"
-    ]
-  },
-  "german": {
-    "translations": [
-      "translation/german.json"
-    ]
-  },
-  "chinese": {
-    "translations": [
-      "translation/chinese.json"
-    ]
-  },
-  "french": {
-    "translations": [
-      "translation/french.json"
-    ]
-  },
-  "author": "Forge MDT contributors"
+	"name" : "HotA hero balance compatibility",
+	"description" : "Adjusts Forge hero specialties and their descriptions to HotA Game Balance: Heroes. No changes to starting armies, economy or skills.",
+	"modType" : "Compatibility",
+	"version" : "1.0",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"hota.gameBalance.heroes"
+	],
+	"heroes" : [
+		"config/forge/heroes.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/english.json"
+		]
+	},
+	"polish" : {
+		"translations" : [
+			"translation/polish.json"
+		],
+		"name" : "Kompatybilność balansu bohaterów HotA",
+		"description" : "Dostosowuje specjalizacje bohaterów Kuźni do HotA Game Balance: Heroes."
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	},
+	"czech" : {
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"author" : "Forge MDT contributors"
 }

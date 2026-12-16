@@ -1,49 +1,49 @@
 {
-	"hergon": {
-		"army": [
+	"hergon" : {
+		"army" : [
 			{
-				"creature": "recruit",
-				"max": 20,
-				"min": 10
+				"creature" : "recruit",
+				"max" : 20,
+				"min" : 10
 			},
 			{
-				"creature": "bionicTrooper",
-				"max": 5,
-				"min": 3
+				"creature" : "bionicTrooper",
+				"max" : 5,
+				"min" : 3
 			},
 			{
-				"creature": "bionicTrooper",
-				"max": 5,
-				"min": 3
+				"creature" : "bionicTrooper",
+				"max" : 5,
+				"min" : 3
 			}
 		],
-		"class": "cyborg",
-		"images": {
-			"large": "forge/heroes/hergon/portraitlarge",
-			"small": "forge/heroes/hergon/portraitsmall",
-			"specialtyLarge": "forge/heroes/hergon/speclarge",
-			"specialtySmall": "forge/heroes/hergon/specsmall"
+		"class" : "cyborg",
+		"images" : {
+			"large" : "forge/heroes/hergon/portraitlarge",
+			"small" : "forge/heroes/hergon/portraitsmall",
+			"specialtyLarge" : "forge/heroes/hergon/speclarge",
+			"specialtySmall" : "forge/heroes/hergon/specsmall"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "resistance"
+				"level" : "basic",
+				"skill" : "resistance"
 			},
 			{
-				"level": "basic",
-				"skill": "learning"
+				"level" : "basic",
+				"skill" : "learning"
 			}
 		],
-		"specialty": {
-			"creature": "bionicTrooper"
+		"specialty" : {
+			"creature" : "bionicTrooper"
 		},
-		"texts": {
-			"biography": "By manipulating dead or moribund corpses of soldiers by using an ancient magic, one can create dreadful mutants, causing terror with their unnatural look. Though most of them, like Walking Dead, do not show any kind of awareness, there are exceptions to this rule. Hergon quickly became a promising general after his comrades had realized that he can make fully conscious decisions and lead the army no worse than the living.",
-			"name": "Hergon",
-			"specialty": {
-				"description": "Bionic Troopers and their upgrades gain +1 Speed and +5% base Attack and Defense for each complete group of 3 hero level(s).",
-				"name": "Bionic Troopers",
-				"tooltip": "Creature Bonus: Bionic Troopers"
+		"texts" : {
+			"biography" : "By manipulating dead or moribund corpses of soldiers by using an ancient magic, one can create dreadful mutants, causing terror with their unnatural look. Though most of them, like Walking Dead, do not show any kind of awareness, there are exceptions to this rule. Hergon quickly became a promising general after his comrades had realized that he can make fully conscious decisions and lead the army no worse than the living.",
+			"name" : "Hergon",
+			"specialty" : {
+				"description" : "Bionic Troopers and their upgrades gain +1 Speed and +5% base Attack and Defense for each complete group of 3 hero level(s).",
+				"name" : "Bionic Troopers",
+				"tooltip" : "Creature Bonus: Bionic Troopers"
 			}
 		}
 	}

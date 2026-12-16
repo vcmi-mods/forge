@@ -1,52 +1,52 @@
 {
-	"14flamius": {
-		"army": [
+	"14flamius" : {
+		"army" : [
 			{
-				"creature": "pyro",
-				"max": 5,
-				"min": 3
+				"creature" : "pyro",
+				"max" : 5,
+				"min" : 3
 			},
 			{
-				"creature": "pyro",
-				"max": 5,
-				"min": 3
+				"creature" : "pyro",
+				"max" : 5,
+				"min" : 3
 			},
 			{
-				"creature": "pyro",
-				"max": 5,
-				"min": 3
+				"creature" : "pyro",
+				"max" : 5,
+				"min" : 3
 			}
 		],
-		"class": "technic",
-		"images": {
-			"large": "forge/heroes/flamius/portraitlarge.png",
-			"small": "forge/heroes/flamius/portraitsmall.png",
-			"specialtyLarge": "forge/heroes/flamius/speclarge.png",
-			"specialtySmall": "forge/heroes/flamius/specsmall.png"
+		"class" : "technic",
+		"images" : {
+			"large" : "forge/heroes/flamius/portraitlarge.png",
+			"small" : "forge/heroes/flamius/portraitsmall.png",
+			"specialtyLarge" : "forge/heroes/flamius/speclarge.png",
+			"specialtySmall" : "forge/heroes/flamius/specsmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "resistance"
+				"level" : "basic",
+				"skill" : "resistance"
 			},
 			{
-				"level": "basic",
-				"skill": "scholar"
+				"level" : "basic",
+				"skill" : "scholar"
 			}
 		],
-		"specialty": {
-			"creature": "pyro"
+		"specialty" : {
+			"creature" : "pyro"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"armageddon"
 		],
-		"texts": {
-			"biography": "When King Kastore made a pact with Eeofol, Flamius was one of the first to replicate the ancient artifacts. His amazing skills in wielding fire were incredibly useful to the newly forming army.",
-			"name": "Flamius",
-			"specialty": {
-				"tooltip": "Creature Bonus: Arsonists",
-				"name": "Arsonists",
-				"description": "Arsonists and their upgrades gain +1 Speed and +5% base Attack and Defense for each complete group of 3 hero level(s)."
+		"texts" : {
+			"biography" : "When King Kastore made a pact with Eeofol, Flamius was one of the first to replicate the ancient artifacts. His amazing skills in wielding fire were incredibly useful to the newly forming army.",
+			"name" : "Flamius",
+			"specialty" : {
+				"tooltip" : "Creature Bonus: Arsonists",
+				"name" : "Arsonists",
+				"description" : "Arsonists and their upgrades gain +1 Speed and +5% base Attack and Defense for each complete group of 3 hero level(s)."
 			}
 		}
 	}

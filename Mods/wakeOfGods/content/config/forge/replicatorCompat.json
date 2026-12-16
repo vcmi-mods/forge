@@ -1,203 +1,203 @@
 {
-  "forge:forge": {
-    "town": {
-      "buildings": {
-        "special1": {
-          "configuration": {
-            "rewards": {
-              "appendItems": [
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:crimsonShieldOfRetribution"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:crimsonShieldOfRetribution"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:deepIronHelmet"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:deepIronHelmet"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:noctivigantBlade"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:noctivigantBlade"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:bloodmarkedBuckler"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:bloodmarkedBuckler"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:gnollToothRing"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:gnollToothRing"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:gemEncrustedRing"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:gemEncrustedRing"
-                    ],
-                    "resources": {
-                      "gold": 1000
-                    }
-                  },
-                  "resources": {
-                    "gold": -1000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:shadowSectMedallion"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:shadowSectMedallion"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:seaKnightsTabbard"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:seaKnightsTabbard"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:runedMithrilBoots"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:runedMithrilBoots"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:ornateMinotaursHorn"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:ornateMinotaursHorn"
-                    ],
-                    "resources": {
-                      "gold": 2500
-                    }
-                  },
-                  "resources": {
-                    "gold": -2500
-                  }
-                },
-                {
-                  "artifacts": [
-                    "wake-of-gods.artifacts:monstersPower"
-                  ],
-                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
-                  "limiter": {
-                    "artifacts": [
-                      "wake-of-gods.artifacts:monstersPower"
-                    ],
-                    "resources": {
-                      "gold": 5000
-                    }
-                  },
-                  "resources": {
-                    "gold": -5000
-                  }
-                }
-              ]
-            }
-          }
-        }
-      }
-    }
-  }
+	"forge:forge" : {
+		"town" : {
+			"buildings" : {
+				"special1" : {
+					"configuration" : {
+						"rewards" : {
+							"appendItems" : [
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:crimsonShieldOfRetribution"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:crimsonShieldOfRetribution"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:deepIronHelmet"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:deepIronHelmet"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:noctivigantBlade"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:noctivigantBlade"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:bloodmarkedBuckler"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:bloodmarkedBuckler"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:gnollToothRing"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:gnollToothRing"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:gemEncrustedRing"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:gemEncrustedRing"
+										],
+										"resources" : {
+											"gold" : 1000
+										}
+									},
+									"resources" : {
+										"gold" : -1000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:shadowSectMedallion"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:shadowSectMedallion"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:seaKnightsTabbard"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:seaKnightsTabbard"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:runedMithrilBoots"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:runedMithrilBoots"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:ornateMinotaursHorn"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:ornateMinotaursHorn"
+										],
+										"resources" : {
+											"gold" : 2500
+										}
+									},
+									"resources" : {
+										"gold" : -2500
+									}
+								},
+								{
+									"artifacts" : [
+										"wake-of-gods.artifacts:monstersPower"
+									],
+									"message" : "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+									"limiter" : {
+										"artifacts" : [
+											"wake-of-gods.artifacts:monstersPower"
+										],
+										"resources" : {
+											"gold" : 5000
+										}
+									},
+									"resources" : {
+										"gold" : -5000
+									}
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+	}
 }

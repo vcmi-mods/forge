@@ -424,5 +424,7 @@
 	"mod.lessrandomstart.name": "Bardziej przewidywalny start",
 	"mod.lessrandomstart.description": "Bohaterowie na początek zawsze otrzymują wszystkie dostępne dla nich startowe oddziały (oraz machinę wojenną), bez ryzyka braku któregokolwiek z nich. Miasta posiadające Fort zawsze mają domyślnie wybudowane siedlisko stworzeń poziomu 2.",
 	"mod.replicatorhota.name": "Artefakty HotA w Replikatorze",
-	"mod.replicatorhota.description": "Dodaje dowódcę Kuźni."
+	"mod.replicatorhota.description": "Dodaje dowódcę Kuźni.",
+	"mod.hotagamebalance.name": "Kompatybilność balansu bohaterów HotA",
+	"mod.hotagamebalance.description": "Dostosowuje specjalizacje bohaterów Kuźni do HotA Game Balance: Heroes."
 }

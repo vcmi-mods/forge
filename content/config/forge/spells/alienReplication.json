@@ -1,95 +1,95 @@
 {
-  "alienReplication": {
-    "type": "ability",
-    "name": "Biological Replication",
-    "school": {
-      "water": true
-    },
-    "level": 4,
-    "power": 10,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "canCastOnSelf": false,
-    "targetType": "CREATURE",
-    "sounds": {
-      "cast": "CLONE"
-    },
-    "flags": {
-      "positive": true,
-      "persistent": true
-    },
-    "targetCondition": {
-      "noneOf": {
-        "bonus.SIEGE_WEAPON": "absolute"
-      }
-    },
-    "levels": {
-      "none": {
-        "range": "0",
-        "description": "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "replication": {
-            "type": "forge:alienReplicationEffect",
-            "hpPerAlien": 1000
-          }
-        },
-        "power": 10
-      },
-      "basic": {
-        "range": "0",
-        "description": "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "replication": {
-            "type": "forge:alienReplicationEffect",
-            "hpPerAlien": 1000
-          }
-        },
-        "power": 10
-      },
-      "advanced": {
-        "range": "0",
-        "description": "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "replication": {
-            "type": "forge:alienReplicationEffect",
-            "hpPerAlien": 1000
-          }
-        },
-        "power": 10
-      },
-      "expert": {
-        "range": "0",
-        "description": "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "replication": {
-            "type": "forge:alienReplicationEffect",
-            "hpPerAlien": 1000
-          }
-        },
-        "power": 10
-      }
-    },
-    "graphics": {
-      "iconBook": "forge/qa24/replication_iconBook.png",
-      "iconScroll": "forge/qa24/replication_iconScroll.png",
-      "iconScenarioBonus": "forge/qa24/replication_iconScenarioBonus.png",
-      "iconEffect": "forge/qa24/replication_iconEffect.png"
-    }
-  }
+	"alienReplication" : {
+		"type" : "ability",
+		"name" : "Biological Replication",
+		"school" : {
+			"water" : true
+		},
+		"level" : 4,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"canCastOnSelf" : false,
+		"targetType" : "CREATURE",
+		"sounds" : {
+			"cast" : "CLONE"
+		},
+		"flags" : {
+			"positive" : true,
+			"persistent" : true
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.SIEGE_WEAPON" : "absolute"
+			}
+		},
+		"levels" : {
+			"none" : {
+				"range" : "0",
+				"description" : "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"replication" : {
+						"type" : "forge:alienReplicationEffect",
+						"hpPerAlien" : 1000
+					}
+				},
+				"power" : 10
+			},
+			"basic" : {
+				"range" : "0",
+				"description" : "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"replication" : {
+						"type" : "forge:alienReplicationEffect",
+						"hpPerAlien" : 1000
+					}
+				},
+				"power" : 10
+			},
+			"advanced" : {
+				"range" : "0",
+				"description" : "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"replication" : {
+						"type" : "forge:alienReplicationEffect",
+						"hpPerAlien" : 1000
+					}
+				},
+				"power" : 10
+			},
+			"expert" : {
+				"range" : "0",
+				"description" : "Clones an allied stack for 3 rounds: up to 1000 base HP per living Alien, never more creatures than the target. Cloned Aliens cannot replicate.",
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"replication" : {
+						"type" : "forge:alienReplicationEffect",
+						"hpPerAlien" : 1000
+					}
+				},
+				"power" : 10
+			}
+		},
+		"graphics" : {
+			"iconBook" : "forge/qa24/replication_iconBook.png",
+			"iconScroll" : "forge/qa24/replication_iconScroll.png",
+			"iconScenarioBonus" : "forge/qa24/replication_iconScenarioBonus.png",
+			"iconEffect" : "forge/qa24/replication_iconEffect.png"
+		}
+	}
 }

@@ -1,14 +1,14 @@
 {
-	"hero.forge.07jonathan.specialty.description": "Shield Bearers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 1 hero level(s).",
-	"hero.forge.02kaleh.specialty.description": "Thugs and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 2 hero level(s).",
-	"hero.forge.14flamius.specialty.description": "Arsonists and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 3 hero level(s).",
-	"hero.forge.hergon.specialty.description": "Bionic Troopers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 3 hero level(s).",
-	"hero.forge.03polestar.specialty.description": "Brain Suckers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 4 hero level(s).",
-	"hero.forge.06tyrrel.specialty.description": "Stingers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 5 hero level(s).",
-	"hero.forge.13mdtAgar.specialty.description": "Sky Brawlers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 6 hero level(s).",
-	"hero.forge.04codgur.specialty.description": "Sky Brawlers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 6 hero level(s).",
-	"hero.forge.10vee.specialty.description": "Ballista Attack and Defense increase by 30% of their base values for every 5 complete hero levels.",
-	"hero.forge.16sheikleen.specialty.description": "Precision grants additional ranged Attack to tier 1–2 / 3–4 / 5–6 / 7+ creatures: +10 / +8 / +6 / +4, respectively.",
-	"hero.forge.11albino.specialty.description": "Firewall deals 2% more damage for each complete group of N hero levels, where N is the target creature tier.",
-	"hero.forge.rialdo.specialty.description": "Armageddon deals 5% more damage for each complete group of N hero levels, where N is the target creature tier."
+	"hero.forge.02kaleh.specialty.description" : "Thugs and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 2 hero level(s).",
+	"hero.forge.03polestar.specialty.description" : "Brain Suckers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 4 hero level(s).",
+	"hero.forge.04codgur.specialty.description" : "Sky Brawlers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 6 hero level(s).",
+	"hero.forge.06tyrrel.specialty.description" : "Stingers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 5 hero level(s).",
+	"hero.forge.07jonathan.specialty.description" : "Shield Bearers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 1 hero level(s).",
+	"hero.forge.10vee.specialty.description" : "Ballista Attack and Defense increase by 30% of their base values for every 5 complete hero levels.",
+	"hero.forge.11albino.specialty.description" : "Firewall deals 2% more damage for each complete group of N hero levels, where N is the target creature tier.",
+	"hero.forge.13mdtAgar.specialty.description" : "Sky Brawlers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 6 hero level(s).",
+	"hero.forge.14flamius.specialty.description" : "Arsonists and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 3 hero level(s).",
+	"hero.forge.16sheikleen.specialty.description" : "Precision grants additional ranged Attack to tier 1–2 / 3–4 / 5–6 / 7+ creatures: +10 / +8 / +6 / +4, respectively.",
+	"hero.forge.hergon.specialty.description" : "Bionic Troopers and their upgrades gain +1 Speed and +20% base Attack and Defense for each complete group of 3 hero level(s).",
+	"hero.forge.rialdo.specialty.description" : "Armageddon deals 5% more damage for each complete group of N hero levels, where N is the target creature tier."
 }
