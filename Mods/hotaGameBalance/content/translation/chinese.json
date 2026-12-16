@@ -1,0 +1,14 @@
+{
+	"hero.forge.07jonathan.specialty.description": "专精生物（盾牌手）及其升级形态速度+1，英雄每达到完整的1级，其基础攻击和防御提高20%。",
+	"hero.forge.02kaleh.specialty.description": "专精生物（地精暴徒）及其升级形态速度+1，英雄每达到完整的2级，其基础攻击和防御提高20%。",
+	"hero.forge.14flamius.specialty.description": "专精生物（纵火者）及其升级形态速度+1，英雄每达到完整的3级，其基础攻击和防御提高20%。",
+	"hero.forge.hergon.specialty.description": "专精生物（仿生人）及其升级形态速度+1，英雄每达到完整的3级，其基础攻击和防御提高20%。",
+	"hero.forge.03polestar.specialty.description": "专精生物（食脑虫）及其升级形态速度+1，英雄每达到完整的4级，其基础攻击和防御提高20%。",
+	"hero.forge.06tyrrel.specialty.description": "专精生物（投弹手）及其升级形态速度+1，英雄每达到完整的5级，其基础攻击和防御提高20%。",
+	"hero.forge.13mdtAgar.specialty.description": "专精生物（Sky Brawlers）及其升级形态速度+1，英雄每达到完整的6级，其基础攻击和防御提高20%。",
+	"hero.forge.04codgur.specialty.description": "专精生物（飞行战士）及其升级形态速度+1，英雄每达到完整的6级，其基础攻击和防御提高20%。",
+	"hero.forge.10vee.specialty.description": "英雄每达到完整的5级，弩车的基础攻击和防御提高30%。",
+	"hero.forge.16sheikleen.specialty.description": "百发百中额外提高1–2 / 3–4 / 5–6 / 7+级生物的远程攻击，依次为：+10 / +8 / +6 / +4。",
+	"hero.forge.11albino.specialty.description": "烈火魔墙的伤害每满N个英雄等级提高5%，N为目标生物等级。",
+	"hero.forge.rialdo.specialty.description": "末日审判的伤害每满N个英雄等级提高5%，N为目标生物等级。"
+}

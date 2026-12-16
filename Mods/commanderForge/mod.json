@@ -13,5 +13,13 @@
 	],
 	"heroClasses" : [
 		"config/forge/commander/classes.json"
-	]
+	],
+	"french" : {
+		"name" : "Commandant de forge",
+		"description" : "Ajoute un commandant pour la Forge."
+	},
+	"polish" : {
+		"name" : "Dowódca Kuźni",
+		"description" : "Dodaje dowódcę Kuźni."
+	}
 }

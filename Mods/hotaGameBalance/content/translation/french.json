@@ -1,0 +1,14 @@
+{
+	"hero.forge.07jonathan.specialty.description": "Les créatures de la spécialité (Shield Bearers) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 1 niveau(x) du héros.",
+	"hero.forge.02kaleh.specialty.description": "Les créatures de la spécialité (Thugs) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 2 niveau(x) du héros.",
+	"hero.forge.14flamius.specialty.description": "Les créatures de la spécialité (Arsonists) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 3 niveau(x) du héros.",
+	"hero.forge.hergon.specialty.description": "Les créatures de la spécialité (Bionic Troopers) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 3 niveau(x) du héros.",
+	"hero.forge.03polestar.specialty.description": "Les créatures de la spécialité (Brain Suckers) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 4 niveau(x) du héros.",
+	"hero.forge.06tyrrel.specialty.description": "Les créatures de la spécialité (Stingers) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 5 niveau(x) du héros.",
+	"hero.forge.13mdtAgar.specialty.description": "Les créatures de la spécialité (Sky Brawlers) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 6 niveau(x) du héros.",
+	"hero.forge.04codgur.specialty.description": "Les créatures de la spécialité (Sky Brawlers) et leurs améliorations gagnent +1 en vitesse et +20 % à leur attaque et défense de base par tranche complète de 6 niveau(x) du héros.",
+	"hero.forge.10vee.specialty.description": "L’attaque et la défense de la baliste augmentent de 30 % de leurs valeurs de base par tranche complète de 5 niveaux du héros.",
+	"hero.forge.16sheikleen.specialty.description": "Précision augmente en plus l’attaque à distance des créatures des niveaux 1–2 / 3–4 / 5–6 / 7+ respectivement de : +10 / +8 / +6 / +4.",
+	"hero.forge.11albino.specialty.description": "Firewall inflige 5 % de dégâts supplémentaires par tranche complète de N niveaux du héros, N étant le niveau de la créature ciblée.",
+	"hero.forge.rialdo.specialty.description": "Armageddon inflige 5 % de dégâts supplémentaires par tranche complète de N niveaux du héros, N étant le niveau de la créature ciblée."
+}

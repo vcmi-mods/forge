@@ -1,0 +1,271 @@
+{
+  "forge:forge": {
+    "town": {
+      "buildings": {
+        "special1": {
+          "configuration": {
+            "rewards": {
+              "appendItems": [
+                {
+                  "artifacts": [
+                    "hota.artifacts:capeOfSilence"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:capeOfSilence"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:crownOfTheFiveSeas"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:crownOfTheFiveSeas"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:demonsHorseshoe"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:demonsHorseshoe"
+                    ],
+                    "resources": {
+                      "gold": 1000
+                    }
+                  },
+                  "resources": {
+                    "gold": -1000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:hideousMask"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:hideousMask"
+                    ],
+                    "resources": {
+                      "gold": 2500
+                    }
+                  },
+                  "resources": {
+                    "gold": -2500
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:pendantOfDownfall"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:pendantOfDownfall"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:ringOfOblivion"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:ringOfOblivion"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:ringOfSuppression"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:ringOfSuppression"
+                    ],
+                    "resources": {
+                      "gold": 1000
+                    }
+                  },
+                  "resources": {
+                    "gold": -1000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:royalArmorOfNix"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:royalArmorOfNix"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:runesOfImminency"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:runesOfImminency"
+                    ],
+                    "resources": {
+                      "gold": 1000
+                    }
+                  },
+                  "resources": {
+                    "gold": -1000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:shamansPuppet"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:shamansPuppet"
+                    ],
+                    "resources": {
+                      "gold": 2500
+                    }
+                  },
+                  "resources": {
+                    "gold": -2500
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:shieldOfNavalGlory"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:shieldOfNavalGlory"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:tridentOfDominion"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:tridentOfDominion"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:wayfarerBoots"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:wayfarerBoots"
+                    ],
+                    "resources": {
+                      "gold": 5000
+                    }
+                  },
+                  "resources": {
+                    "gold": -5000
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:charmOfEclipse"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:charmOfEclipse"
+                    ],
+                    "resources": {
+                      "gold": 2500
+                    }
+                  },
+                  "resources": {
+                    "gold": -2500
+                  }
+                },
+                {
+                  "artifacts": [
+                    "hota.artifacts:sealOfSunset"
+                  ],
+                  "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                  "limiter": {
+                    "artifacts": [
+                      "hota.artifacts:sealOfSunset"
+                    ],
+                    "resources": {
+                      "gold": 2500
+                    }
+                  },
+                  "resources": {
+                    "gold": -2500
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

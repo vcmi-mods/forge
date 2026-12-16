@@ -1,49 +1,49 @@
 {
-	"07jonathan" : {
-		"army" : [
+	"07jonathan": {
+		"army": [
 			{
-				"creature" : "recruit",
-				"max" : 20,
-				"min" : 10
+				"creature": "recruit",
+				"max": 20,
+				"min": 10
 			},
 			{
-				"creature" : "recruit",
-				"max" : 20,
-				"min" : 10
+				"creature": "recruit",
+				"max": 20,
+				"min": 10
 			},
 			{
-				"creature" : "recruit",
-				"max" : 20,
-				"min" : 10
+				"creature": "recruit",
+				"max": 20,
+				"min": 10
 			}
 		],
-		"class" : "cyborg",
-		"images" : {
-			"large" : "forge/heroes/jonathan/portraitlarge.png",
-			"small" : "forge/heroes/jonathan/portraitsmall.png",
-			"specialtyLarge" : "forge/heroes/jonathan/speclarge.png",
-			"specialtySmall" : "forge/heroes/jonathan/specsmall.png"
+		"class": "cyborg",
+		"images": {
+			"large": "forge/heroes/jonathan/portraitlarge.png",
+			"small": "forge/heroes/jonathan/portraitsmall.png",
+			"specialtyLarge": "forge/heroes/jonathan/speclarge.png",
+			"specialtySmall": "forge/heroes/jonathan/specsmall.png"
 		},
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "resistance"
+				"level": "basic",
+				"skill": "resistance"
 			},
 			{
-				"level" : "basic",
-				"skill" : "armorer"
+				"level": "basic",
+				"skill": "armorer"
 			}
 		],
-		"specialty" : {
-			"creature" : "recruit"
+		"specialty": {
+			"creature": "recruit"
 		},
-		"texts" : {
-			"biography" : "Usually someone as taciturn as Jonathan is rather not a good leader. This time, however, the exception proves the rule and as a result Kastore's army gained a great general.",
-			"name" : "Jonathan",
-			"specialty" : {
-				"tooltip" : "Creature Bonus: Shield Bearers",
-				"name" : "Shield Bearers",
-				"description" : "Increases the speed of Shield Bearers or Pavise Bearers by 1 and their Attack and Defense skills by 5% for each level attained after 1st level."
+		"texts": {
+			"biography": "Usually someone as taciturn as Jonathan is rather not a good leader. This time, however, the exception proves the rule and as a result Kastore's army gained a great general.",
+			"name": "Jonathan",
+			"specialty": {
+				"tooltip": "Creature Bonus: Shield Bearers",
+				"name": "Shield Bearers",
+				"description": "Shield Bearers and their upgrades gain +1 Speed and +5% base Attack and Defense for each complete group of 1 hero level(s)."
 			}
 		}
 	}

@@ -10,5 +10,13 @@
 	],
 	"factions" : [
 		"config/forge/forgeConnector"
-	]
+	],
+	"french" : {
+		"name" : "Raccordement en Enrobé",
+		"description" : "Remplace le terrain d'origine de Forge : la terre est substituée par de l'asphalte."
+	},
+	"polish" : {
+		"name" : "Łącznik z terenem Asfalt",
+		"description" : "Zmienia teren natywny Kuźni z gołej ziemi na asfalt."
+	}
 }
