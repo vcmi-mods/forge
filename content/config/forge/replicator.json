@@ -1,0 +1,1651 @@
+{
+  "forge": {
+    "town": {
+      "buildings": {
+        "special1": {
+          "configuration": {
+            "rewards": [
+              {
+                "artifacts": [
+                  "centaurAxe"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "centaurAxe"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "blackshardOfTheDeadKnight"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "blackshardOfTheDeadKnight"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "greaterGnollsFlail"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "greaterGnollsFlail"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "ogresClubOfHavoc"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ogresClubOfHavoc"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "swordOfHellfire"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "swordOfHellfire"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "shieldOfTheDwarvenLords"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "shieldOfTheDwarvenLords"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "shieldOfTheYawningDead"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "shieldOfTheYawningDead"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "bucklerOfTheGnollKing"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "bucklerOfTheGnollKing"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "targOfTheRampagingOgre"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "targOfTheRampagingOgre"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "shieldOfTheDamned"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "shieldOfTheDamned"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "helmOfTheAlabasterUnicorn"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "helmOfTheAlabasterUnicorn"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "skullHelmet"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "skullHelmet"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "helmOfChaos"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "helmOfChaos"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "crownOfTheSupremeMagi"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "crownOfTheSupremeMagi"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "hellstormHelmet"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "hellstormHelmet"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "breastplateOfPetrifiedWood"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "breastplateOfPetrifiedWood"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "ribCage"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ribCage"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "scalesOfTheGreaterBasilisk"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "scalesOfTheGreaterBasilisk"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "tunicOfTheCyclopsKing"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "tunicOfTheCyclopsKing"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "breastplateOfBrimstone"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "breastplateOfBrimstone"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "armorOfWonder"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "armorOfWonder"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "quietEyeOfTheDragon"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "quietEyeOfTheDragon"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "redDragonFlameTongue"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "redDragonFlameTongue"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "dragonScaleShield"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "dragonScaleShield"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "dragonboneGreaves"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "dragonboneGreaves"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "dragonWingTabard"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "dragonWingTabard"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "necklaceOfDragonteeth"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "necklaceOfDragonteeth"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "stillEyeOfTheDragon"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "stillEyeOfTheDragon"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "cloverOfFortune"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "cloverOfFortune"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "cardsOfProphecy"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "cardsOfProphecy"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "ladybirdOfLuck"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ladybirdOfLuck"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "badgeOfCourage"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "badgeOfCourage"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "crestOfValor"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "crestOfValor"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "glyphOfGallantry"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "glyphOfGallantry"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "speculum"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "speculum"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "spyglass"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "spyglass"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "amuletOfTheUndertaker"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "amuletOfTheUndertaker"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "vampiresCowl"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "vampiresCowl"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "deadMansBoots"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "deadMansBoots"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "garnitureOfInterference"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "garnitureOfInterference"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "surcoatOfCounterpoise"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "surcoatOfCounterpoise"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "bowOfElvenCherrywood"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "bowOfElvenCherrywood"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "bowstringOfTheUnicornsMane"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "bowstringOfTheUnicornsMane"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "angelFeatherArrows"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "angelFeatherArrows"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "birdOfPerception"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "birdOfPerception"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "stoicWatchman"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "stoicWatchman"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "emblemOfCognizance"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "emblemOfCognizance"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "statesmansMedal"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "statesmansMedal"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "diplomatsRing"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "diplomatsRing"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "ambassadorsSash"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ambassadorsSash"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "ringOfTheWayfarer"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ringOfTheWayfarer"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "equestriansGloves"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "equestriansGloves"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "necklaceOfOceanGuidance"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "necklaceOfOceanGuidance"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "charmOfMana"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "charmOfMana"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "talismanOfMana"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "talismanOfMana"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "mysticOrbOfMana"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "mysticOrbOfMana"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "collarOfConjuring"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "collarOfConjuring"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "ringOfConjuring"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ringOfConjuring"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "capeOfConjuring"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "capeOfConjuring"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "orbOfTheFirmament"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "orbOfTheFirmament"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "orbOfSilt"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "orbOfSilt"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "orbOfTempestuousFire"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "orbOfTempestuousFire"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "orbOfDrivingRain"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "orbOfDrivingRain"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "recantersCloak"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "recantersCloak"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "spiritOfOppression"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "spiritOfOppression"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "hourglassOfTheEvilHour"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "hourglassOfTheEvilHour"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "goldenBow"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "goldenBow"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "sphereOfPermanence"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "sphereOfPermanence"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "ringOfVitality"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ringOfVitality"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "ringOfLife"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ringOfLife"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "vialOfLifeblood"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "vialOfLifeblood"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "necklaceOfSwiftness"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "necklaceOfSwiftness"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "bootsOfSpeed"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "bootsOfSpeed"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "capeOfVelocity"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "capeOfVelocity"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfDispassion"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfDispassion"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfSecondSight"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfSecondSight"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfHoliness"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfHoliness"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfLife"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfLife"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfDeath"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfDeath"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfFreeWill"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfFreeWill"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfNegativity"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfNegativity"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfTotalRecall"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfTotalRecall"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "pendantOfCourage"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "pendantOfCourage"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "everflowingCrystalCloak"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "everflowingCrystalCloak"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "ringOfInfiniteGems"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "ringOfInfiniteGems"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "everpouringVialOfMercury"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "everpouringVialOfMercury"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "inexhaustibleCartOfOre"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "inexhaustibleCartOfOre"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "eversmokingRingOfSulfur"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "eversmokingRingOfSulfur"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "inexhaustibleCartOfLumber"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "inexhaustibleCartOfLumber"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "endlessBagOfGold"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "endlessBagOfGold"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "legsOfLegion"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 1000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "legsOfLegion"
+                  ],
+                  "resources": {
+                    "gold": 1000
+                  }
+                },
+                "resources": {
+                  "gold": -1000
+                }
+              },
+              {
+                "artifacts": [
+                  "loinsOfLegion"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "loinsOfLegion"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "torsoOfLegion"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 2500 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "torsoOfLegion"
+                  ],
+                  "resources": {
+                    "gold": 2500
+                  }
+                },
+                "resources": {
+                  "gold": -2500
+                }
+              },
+              {
+                "artifacts": [
+                  "armsOfLegion"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "armsOfLegion"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "headOfLegion"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "headOfLegion"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              },
+              {
+                "artifacts": [
+                  "shacklesOfWar"
+                ],
+                "message": "{Replicator}\n\nThe machine can produce a copy of this artifact. The original will remain with your hero. Replication fee: 5000 gold. Accept this offer?",
+                "limiter": {
+                  "artifacts": [
+                    "shacklesOfWar"
+                  ],
+                  "resources": {
+                    "gold": 5000
+                  }
+                },
+                "resources": {
+                  "gold": -5000
+                }
+              }
+            ],
+            "onSelectMessage": "{Replicator}\n\nThe machine is ready to copy one of your artifacts.",
+            "onEmptyMessage": "{Replicator}\n\nNo eligible artifacts were found. Return with an artifact.",
+            "selectMode": "selectRandom",
+            "visitMode": "unlimited",
+            "canRefuse": true
+          }
+        }
+      }
+    }
+  }
+}

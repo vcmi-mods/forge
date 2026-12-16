@@ -30,5 +30,13 @@
 				100
 			]
 		}
+	},
+	"french" : {
+		"name" : "Début moins aléatoire",
+		"description" : "Les héros disposant d’une armée de départ possèdent toujours toutes leurs unités (ainsi qu’une machine de guerre) ; aucune d’entre elles ne peut manquer. Les villes dotées d’un fort disposent systématiquement, par défaut, d’un bâtiment de recrutement de niveau 2."
+	},
+	"polish" : {
+		"name" : "Bardziej przewidywalny start",
+		"description" : "Bohaterowie na początek zawsze otrzymują wszystkie dostępne dla nich startowe oddziały (oraz machinę wojenną), bez ryzyka braku któregokolwiek z nich. Miasta posiadające Fort zawsze mają domyślnie wybudowane siedlisko stworzeń poziomu 2."
 	}
 }

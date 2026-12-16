@@ -1,53 +1,54 @@
 {
-	"10vee" : {
-		"army" : [
+	"10vee": {
+		"army": [
 			{
-				"creature" : "recruit",
-				"max" : 20,
-				"min" : 10
+				"creature": "recruit",
+				"max": 20,
+				"min": 10
 			},
 			{
-				"creature" : "ballista",
-				"max" : 1,
-				"min" : 1
+				"creature": "ballista",
+				"max": 1,
+				"min": 1
 			},
 			{
-				"creature" : "pyro",
-				"max" : 5,
-				"min" : 3
+				"creature": "pyro",
+				"max": 5,
+				"min": 3
 			}
 		],
-		"class" : "technic",
-		"female" : true,
-		"images" : {
-			"large" : "forge/heroes/vee/portraitlarge.png",
-			"small" : "forge/heroes/vee/portraitsmall.png",
-			"specialtyLarge" : "forge/heroes/vee/speclarge.png",
-			"specialtySmall" : "forge/heroes/vee/specsmall.png"
+		"class": "technic",
+		"female": true,
+		"images": {
+			"large": "forge/heroes/vee/portraitlarge.png",
+			"small": "forge/heroes/vee/portraitsmall.png",
+			"specialtyLarge": "forge/heroes/vee/speclarge.png",
+			"specialtySmall": "forge/heroes/vee/specsmall.png"
 		},
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "ballistics"
+				"level": "basic",
+				"skill": "ballistics"
 			},
 			{
-				"level" : "basic",
-				"skill" : "artillery"
+				"level": "basic",
+				"skill": "artillery"
 			}
 		],
-		"specialty" : {
-			"creature" : "ballista"
+		"specialty": {
+			"creature": "ballista",
+			"creatureLevel": 5
 		},
-		"spellbook" : [
+		"spellbook": [
 			"disruptingRay"
 		],
-		"texts" : {
-			"biography" : "Since her youth, Vee was paying more attention to the War Machines rather than magic. Her parents managed to instill both of those passions into their daughter, allowing her to become a powerful Technician.",
-			"name" : "Vee",
-			"specialty" : {
-				"tooltip" : "Creature Bonus: Ballista",
-				"name" : "Ballista",
-				"description" : "Increases the Attack and Defense skills of any Ballista by 5% for every 5 levels (rounded up)."
+		"texts": {
+			"biography": "Since her youth, Vee was paying more attention to the War Machines rather than magic. Her parents managed to instill both of those passions into their daughter, allowing her to become a powerful Technician.",
+			"name": "Vee",
+			"specialty": {
+				"tooltip": "Creature Bonus: Ballista",
+				"name": "Ballista",
+				"description": "Ballista Attack and Defense increase by 5% of their base values for every 5 complete hero levels."
 			}
 		}
 	}

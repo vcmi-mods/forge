@@ -1,0 +1,18 @@
+{
+  "alienReplicationEffect": {
+    "implements": "spellEffect",
+    "script": "spells/alienReplication",
+    "schema": {
+      "properties": {
+        "type": {},
+        "indirect": {},
+        "optional": {},
+        "hpPerAlien": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "patches": []
+  }
+}

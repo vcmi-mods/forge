@@ -1,0 +1,13 @@
+{
+  "name": "Replicator compatibility — hornOfTheAbyss",
+  "description": "Adds only Treasure, Minor and Major artifact replication recipes; excludes Relic and Special artifacts.",
+  "version": "1.0.0",
+  "author": "Forge QA compatibility patch",
+  "modType": "Compatibility",
+  "depends": [
+    "hota.artifacts"
+  ],
+  "factions": [
+    "config/forge/replicatorCompat"
+  ]
+}
