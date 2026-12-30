@@ -250,5 +250,10 @@
 	"scripts" : [
 		"config/forge/spells/alienReplicationScript.json",
 		"config/forge/spells/seldonDurationScript.json"
-	]
+	],
+	"belarusian" : {
+		"translations" : [
+			"translation/belarusian.json"
+		]
+	}
 }
